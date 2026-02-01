@@ -27,6 +27,7 @@
 Официальная инструкция по изменению координат срабатывания ножа для обрезки пластика. Позволяет устранить проблемы с недорезанием или заклиниванием при смене филамента.
 
 <img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/cc347da8-2b84-4c17-9ed3-c267b745c4d8" />
+
 [Видео](https://github.com/lDOCI/Flashforge/releases/download/Adventurer/video_2026-02-02_01-35-21.mp4)
 
 
@@ -37,4 +38,4 @@
 
 *   **Инструкция в базе знаний ZMOD:** [Открыть на GitHub](https://github.com/ghzserg/zmod/wiki/AD5X#%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BA%D0%BE%D1%80%D0%B7%D0%B8%D0%BD%D1%8B-%D0%BD%D0%B0-%D1%80%D0%BE%D0%B4%D0%BD%D0%BE%D0%B9-%D0%BF%D1%80%D0%BE%D1%88%D0%B8%D0%B2%D0%BA%D0%B5-ad5x)
 
-[Наверх](#оглавление)![alt](url)
+[Наверх](#оглавление)
