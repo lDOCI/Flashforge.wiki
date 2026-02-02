@@ -35,6 +35,8 @@
 *   **Схема/Фото распиновки:**
     <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/4bc57af6-9cf0-4bbc-9410-c2d21230fbd9" />
     <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/e7eb6dac-428a-459b-bbad-f41541d69ee4" />
+    <img width="1595" height="768" alt="image" src="https://github.com/user-attachments/assets/1d14f4b7-64f5-41ad-aedb-d3e123317b6d" />
+    <img width="1596" height="770" alt="image" src="https://github.com/user-attachments/assets/1ed3c2b3-d2d2-4e9a-a68f-24af746a727e" />
 
 ### Файлы
 *   **Скачать FF_AD5X_Bambumod:** [Ссылка на файл](https://github.com/lDOCI/Flashforge/releases/download/Adventurer/FF_AD5X_Bambumod.STEP)
