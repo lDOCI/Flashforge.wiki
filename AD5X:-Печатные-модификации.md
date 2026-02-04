@@ -19,8 +19,8 @@
 Доступны две версии модели:
 1.  **Standard:** С цельным основанием.
 2.  **Lightweight:** Облегченная версия.
-<img width="719" height="1280" alt="image" src="https://github.com/user-attachments/assets/7291f8f1-6eb7-47ff-bcd5-f5b13c8a79c4" />
-<img width="719" height="1280" alt="image" src="https://github.com/user-attachments/assets/e563afad-2232-403f-b3d3-7dfbd06229c3" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/7291f8f1-6eb7-47ff-bcd5-f5b13c8a79c4" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/e563afad-2232-403f-b3d3-7dfbd06229c3" />
 
 ### Спецификация крепежа (BOM)
 Для сборки требуются вплавляемые гайки (heat-set inserts) и магнит:
@@ -33,10 +33,10 @@
 **Необходимо перепаять разъём**, используя коннектор от оригинального нагревателя AD5X.
 
 *   **Схема/Фото распиновки:**
-    <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/4bc57af6-9cf0-4bbc-9410-c2d21230fbd9" />
-    <img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/e7eb6dac-428a-459b-bbad-f41541d69ee4" />
-    <img width="1595" height="768" alt="image" src="https://github.com/user-attachments/assets/1d14f4b7-64f5-41ad-aedb-d3e123317b6d" />
-    <img width="1596" height="770" alt="image" src="https://github.com/user-attachments/assets/1ed3c2b3-d2d2-4e9a-a68f-24af746a727e" />
+    <img width="100%" alt="image" src="https://github.com/user-attachments/assets/4bc57af6-9cf0-4bbc-9410-c2d21230fbd9" />
+    <img width="100%" alt="image" src="https://github.com/user-attachments/assets/e7eb6dac-428a-459b-bbad-f41541d69ee4" />
+    <img width="100%" alt="image" src="https://github.com/user-attachments/assets/1d14f4b7-64f5-41ad-aedb-d3e123317b6d" />
+    <img width="100%" alt="image" src="https://github.com/user-attachments/assets/1ed3c2b3-d2d2-4e9a-a68f-24af746a727e" />
 
 ### Файлы
 *   **Скачать FF_AD5X_Bambumod:** [Ссылка на файл](https://github.com/lDOCI/Flashforge/releases/download/Adventurer/FF_AD5X_Bambumod.STEP)
