@@ -26,7 +26,7 @@
 ## 2. Настройка положения отрезки филамента
 Официальная инструкция по изменению координат срабатывания ножа для обрезки пластика. Позволяет устранить проблемы с недорезанием или заклиниванием при смене филамента.
 
-<img width="576" height="1280" alt="image" src="https://github.com/user-attachments/assets/cc347da8-2b84-4c17-9ed3-c267b745c4d8" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/cc347da8-2b84-4c17-9ed3-c267b745c4d8" />
 
 [Видео](https://github.com/lDOCI/Flashforge/releases/download/Adventurer/video_2026-02-02_01-35-21.mp4)
 
