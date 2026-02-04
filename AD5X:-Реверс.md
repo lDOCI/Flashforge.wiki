@@ -21,10 +21,10 @@
 ## Размеры хотендов
 Чертежи и сравнительные размеры доступных на рынке хотендов.
 
-<img width="1280" height="800" alt="image" src="https://github.com/user-attachments/assets/20174aca-fca6-48b3-b7bd-8b1d4231dae6" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/20174aca-fca6-48b3-b7bd-8b1d4231dae6" />
 
 **Детальные размеры:**
-<img width="1280" height="862" alt="image" src="https://github.com/user-attachments/assets/cc0820e2-6e3e-4058-a21c-944ea11524ab" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/cc0820e2-6e3e-4058-a21c-944ea11524ab" />
 
 [Наверх](#оглавление)
 
