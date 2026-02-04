@@ -18,11 +18,11 @@
 ## 2. Боковые панели
 Чертежи и внешний вид боковых панелей.
 
-<img width="1256" height="1254" alt="image" src="https://github.com/user-attachments/assets/2200ba33-4a47-4950-82d2-328f4e27466a" />
-<img width="1061" height="887" alt="image" src="https://github.com/user-attachments/assets/820c25b6-743d-4f2b-bdbc-9ea2684a500d" />
-<img width="1228" height="1092" alt="image" src="https://github.com/user-attachments/assets/b0c53bbe-8eec-4062-9d11-fa3c61d39268" />
-<img width="1280" height="684" alt="image" src="https://github.com/user-attachments/assets/5e167497-7f17-4993-8105-af19e4813aec" />
-<img width="1280" height="651" alt="image" src="https://github.com/user-attachments/assets/db7507fb-d246-4d21-a83c-0f07b5ffbd24" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/2200ba33-4a47-4950-82d2-328f4e27466a" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/820c25b6-743d-4f2b-bdbc-9ea2684a500d" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/b0c53bbe-8eec-4062-9d11-fa3c61d39268" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/5e167497-7f17-4993-8105-af19e4813aec" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/db7507fb-d246-4d21-a83c-0f07b5ffbd24" />
 
 ---
 
@@ -33,7 +33,7 @@
 *   **Скачать чертежи (DXF):** [Ссылка на архив](https://github.com/lDOCI/Flashforge/releases/download/Adventurer/ff.ad5.dxf)
 
 **Схема сборки:**
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/6b72d7fb-9835-48ee-a06c-c5cc27f7da4d" />
+<img width="100%" alt="image" src="https://github.com/user-attachments/assets/6b72d7fb-9835-48ee-a06c-c5cc27f7da4d" />
 
 ---
 
