@@ -195,7 +195,7 @@
         *   `calibration_data_y_DATE_TIME.csv`
 5.  **Анализ:**
     *   Скачайте файлы на ПК.
-    *   Запустите **Klipper Input Shaping Assistant**.
+    *   Запустите **Klipper Input Shaping Assistant** или **Flashforge Calibration Assistant**.
     *   Откройте файлы `.csv` в программе.
 
 
